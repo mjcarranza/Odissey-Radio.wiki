@@ -8,6 +8,10 @@
 
 ## Descomposición de _User Stories_ en tareas y asignación a los miembros del equipo
 #### (la asignación a cada miembro puede verse en la esquina inferior derecha de cada _story_)
+![image](https://user-images.githubusercontent.com/49792796/97765845-6f273d00-1ad9-11eb-8899-94831931ddc5.png)
+
+
+
 ![image](https://user-images.githubusercontent.com/49792796/97766116-afd38600-1ada-11eb-8d63-3fee8015e1cc.png)
 ![image](https://user-images.githubusercontent.com/49792796/97766156-d5608f80-1ada-11eb-9f19-8ea4fe8a6e7c.png)
 ![image](https://user-images.githubusercontent.com/49792796/97766162-dee9f780-1ada-11eb-8063-7f7868e72d78.png)
