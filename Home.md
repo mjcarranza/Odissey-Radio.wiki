@@ -1,1 +1,10 @@
-Welcome to the Odissey-Radio wiki!
+### ¡Bienvenido a la Wiki de Odissey Radio!
+En esta página se encuentran las diferentes secciones que corresponden a la documentación externa del proyecto. Para ver el código o clonar el repositorio puede ir a la sección principal en [este enlace](github.com/mjcarranza/Odissey-Radio).
+
+## Secciones de la documentación
+* [Descripción del problema](google.com)
+* [Administración del proyecto](google.com/1)
+* [Diagrama de Clases](google.com/2)
+* [Descripción de las Estructuras de Datos](google.com/3)
+* [Descripción de los Algoritmos Desarrollados](google.com/4)
+* [Problemas Encontrados en forma de Bugs](google.com/5)
