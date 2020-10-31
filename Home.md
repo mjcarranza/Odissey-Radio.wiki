@@ -3,7 +3,7 @@ En esta página se encuentran las diferentes secciones que corresponden a la doc
 
 ## Secciones de la documentación
 * [Descripción del problema](google.com)
-* [Administración del proyecto](google.com/1)
+* [Administración del proyecto](https://github.com/mjcarranza/Odissey-Radio/wiki/Administraci%C3%B3n-del-proyecto)
 * [Diagrama de Clases](google.com/2)
 * [Descripción de las Estructuras de Datos](google.com/3)
 * [Descripción de los Algoritmos Desarrollados](google.com/4)
