@@ -1,7 +1,3 @@
-## Diagrama de Clases
-![Diagrama de Clases D2P1](https://user-images.githubusercontent.com/49792796/97768151-b8ca5480-1ae6-11eb-88ca-2dbe814b1759.png)
-
-
 ## Distribución por Criticalidad y Plan de Iteraciones
 ![Criticality and Frequency user story diagram](https://user-images.githubusercontent.com/49792796/97765687-aea15980-1ad8-11eb-8141-ae4ce401aaf5.png)
 
