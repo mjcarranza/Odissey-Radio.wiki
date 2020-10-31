@@ -7,4 +7,4 @@ En esta página se encuentran las diferentes secciones que corresponden a la doc
 * [Diagrama de Clases](google.com/2)
 * [Descripción de las Estructuras de Datos](google.com/3)
 * [Descripción de los Algoritmos Desarrollados](google.com/4)
-* [Problemas Encontrados en forma de Bugs](google.com/5)
+* [Problemas Encontrados en forma de Bugs](https://github.com/mjcarranza/Odissey-Radio/wiki/Bugs-Encontrados)
