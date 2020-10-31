@@ -1,6 +1,6 @@
 ## Distribución por Criticalidad y Plan de Iteraciones
 ![Criticality and Frequency user story diagram](https://user-images.githubusercontent.com/49792796/97765687-aea15980-1ad8-11eb-8141-ae4ce401aaf5.png)
-
+![image](https://user-images.githubusercontent.com/49792796/97768389-57a38080-1ae8-11eb-93fd-0ec2d02d0e3e.png)
 
 ## Descomposición de _User Stories_ en tareas y asignación a los miembros del equipo
 #### (la asignación a cada miembro puede verse en la esquina inferior derecha de cada _story_)
