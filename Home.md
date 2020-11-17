@@ -1,5 +1,5 @@
 ### ¡Bienvenido a la Wiki de Odissey Radio!
-En esta página se encuentran las diferentes secciones que corresponden a la documentación externa del proyecto. Para ver el código o clonar el repositorio puede ir a la sección principal en [este enlace](github.com/mjcarranza/Odissey-Radio).
+En esta página se encuentran las diferentes secciones que corresponden a la documentación externa del proyecto. Para ver el código o clonar el repositorio puede ir a la sección principal en [este enlace](https://github.com/mjcarranza/Bomber-TEC).
 
 ## Secciones de la documentación
 * [Descripción del problema](https://github.com/mjcarranza/Odissey-Radio/wiki/Descripci%C3%B3n-del-problema)
